@@ -61,6 +61,13 @@ Built for enterprise products. The code and client names are confidential, so th
 - **[Road Accident Severity](https://github.com/RajKumarBiswokarma/RoadAccidentSeverityPrediction):** I found data leakage in my own model. Its 92% accuracy was really 80%, so I rebuilt the evaluation and documented what went wrong.
 - **[Data Science with Python](https://github.com/RajKumarBiswokarma/datascience-7_8):** course notebooks from Python basics to deep learning, plus an introduction to LLMs.
 
+## Courses I teach
+
+Solved class notebooks with theory, exercises and full solutions. I add each new day after teaching it.
+
+- **[Data Science and Machine Learning](https://github.com/RajKumarBiswokarma/data-science-and-machine-learning):** NumPy, AI-assisted analytics, and loading, cleaning and filtering data with Pandas so far.
+- **[Python and Data Structures](https://github.com/RajKumarBiswokarma/python-data-structures):** Python basics, functions, recursion, lists and tuples so far.
+
 ## Tools
 
 **LLMs:** Gemini, Vertex AI, Google ADK, LangGraph, Ollama, structured output, hybrid search, LLM-as-judge  
