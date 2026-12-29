@@ -38,7 +38,7 @@ The part I care about most is evaluation. It's easy to make an LLM demo look goo
 The code for these two is private for now.
 
 - **PlayCorpus:** turns a book PDF into a script where every line of dialogue is matched to its speaker. It combines rules with a small language model running locally (Qwen3-8B), so there are no API costs. It matched 95% of 342 test lines, against 48.5% with rules alone. The test labels were drafted with AI and still need a full human check.
-- **SEO article generator**: a LangGraph agent plans, writes and checks articles. Code checks and an LLM judge then score each one on seven measures.
+- **SEO article generator** (freelance project): a LangGraph agent plans, writes and checks articles. Code checks and an LLM judge then score each one on seven measures.
 
 ## Work projects
 
